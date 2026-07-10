@@ -4,23 +4,17 @@
 
 const music = document.getElementById("music");
 
-window.addEventListener("load", () => {
+music.volume = 0.3;
 
-    music.volume = 0.3;
+function reproducirMusica() {
 
-    const playPromise = music.play();
+    music.play().catch(() => {
 
-    if (playPromise !== undefined) {
+        console.log("El navegador requiere una interacción para reproducir la música.");
 
-        playPromise.catch(() => {
+    });
 
-            console.log("El navegador bloqueó la reproducción automática.");
-
-        });
-
-    }
-
-});
+}
 
 // =========================
 // BOTÓN COMENZAR
@@ -29,6 +23,8 @@ window.addEventListener("load", () => {
 const startButton = document.getElementById("startButton");
 
 startButton.addEventListener("click", () => {
+
+    reproducirMusica();
 
     document.getElementById("cover").scrollIntoView({
 
