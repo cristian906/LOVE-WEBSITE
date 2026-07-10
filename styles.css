@@ -941,153 +941,187 @@ body{
     }
 
 }
-/* ==========================
+/* ===========================
    RESPONSIVE PARA CELULAR
-========================== */
+=========================== */
 
-@media screen and (max-width: 768px) {
+@media (max-width:768px){
 
-    body{
-        overflow-x:hidden;
-    }
+body{
 
-    section{
-        padding:60px 20px;
-    }
+    overflow-x:hidden;
 
-    /* TÍTULO */
+}
 
-    .welcome__title{
-        font-size:2.5rem;
-        line-height:1.2;
-    }
+section{
 
-    .welcome__subtitle{
-        font-size:1rem;
-    }
+    padding:60px 20px;
 
-    .welcome__text,
-    .love-quote{
-        font-size:1rem;
-        padding:0 10px;
-    }
+}
 
-    /* BOTÓN */
+.welcome__title{
 
-    #startButton{
+    font-size:2.5rem;
+    font-size: clamp(2.3rem, 8vw, 5rem);
+    text-align: center;
+    line-height: 1.1;
+    padding: 0 15px;
 
-        width:90%;
-        max-width:320px;
+}
 
-        font-size:18px;
+.welcome__subtitle{
 
-        padding:15px;
+    font-size:1rem;
+    font-size: clamp(0.9rem,3vw,1.4rem);
+    text-align:center;
+    padding:0 15px;
 
-    }
+}
 
-    /* PORTADA */
+.welcome__text{
 
-    .cover{
+    max-width:700px;
 
-        display:flex;
+    margin:20px auto;
 
-        flex-direction:column;
+    text-align:center;
 
-        align-items:center;
+    padding:0 20px;
 
-        text-align:center;
+    line-height:1.8;
 
-    }
+}
 
-    .cover img{
+.love-quote{
 
-        width:90%;
+    max-width:700px;
 
-        max-width:350px;
+    margin:auto;
 
-        border-radius:20px;
+    padding:0 20px;
 
-    }
+    text-align:center;
 
-    .cover__text{
+    line-height:1.8;
 
-        width:100%;
+}
+.logo-love img{
 
-        margin-top:20px;
+    width:120px;
 
-    }
+}
 
-    .cover__text h2{
+.rose{
 
-        font-size:2rem;
+    transform:scale(.8);
 
-    }
+}
 
-    .cover__text p{
+.cover{
 
-        font-size:1rem;
+    flex-direction:column;
 
-    }
+    gap:30px;
 
-    /* CONTADOR */
+    text-align:center;
 
-    #timeTogether{
+}
 
-        font-size:24px;
+.cover img{
 
-        line-height:1.8;
+    width:100%;
 
-    }
+    max-width:350px;
 
-    /* CARTA */
+}
 
-    .letterContent{
+.cover__text{
 
-        width:90%;
+    width:100%;
 
-        margin:auto;
+}
 
-        padding:25px;
+.gallery__container{
 
-        font-size:17px;
+    display:grid;
 
-    }
+    grid-template-columns:1fr;
 
-    /* GALERÍA */
+    gap:20px;
 
-    .gallery__container{
+}
 
-        display:grid;
+.gallery__container img{
 
-        grid-template-columns:1fr;
+    width:100%;
 
-        gap:20px;
+    height:300px;
 
-    }
+    object-fit:cover;
 
-    .gallery__container img{
+}
 
-        width:100%;
+#timeTogether{
 
-        height:280px;
+    display:grid;
 
-        object-fit:cover;
+    grid-template-columns:repeat(2,1fr);
 
-        border-radius:15px;
+    gap:15px;
 
-    }
+}
 
-    /* MENSAJE FINAL */
+.time-card{
 
-    .final h1{
+    padding:15px;
 
-        font-size:2rem;
+}
 
-    }
+.time-card h2{
 
-    .final p{
+    font-size:2rem;
 
-        font-size:1rem;
+}
+
+.letterContent{
+
+    width:95%;
+
+    padding:25px;
+
+}
+
+button{
+
+    width:90%;
+
+    max-width:300px;
+
+    font-size:1rem;
+
+}
+
+.final h1{
+
+    font-size:2rem;
+
+}
+
+.final p{
+
+    font-size:1rem;
+
+}
+
+}
+
+@media(max-width:768px){
+
+    .rose{
+
+        transform:scale(.65);
+
+        margin:40px auto;
 
     }
 
